@@ -1,0 +1,11 @@
+{
+  "grok_api_key": "",
+  "grok_api_url": "https://api.x.ai/v1/chat/completions",
+  "spread": 0.05,
+  "timezone": "Asia/Shanghai",
+  "interval_minutes": 15,
+  "backtest_checkpoints": [3, 5, 8],
+  "binance_api_url": "https://api.binance.com/api/v3",
+  "fear_greed_api_url": "https://api.alternative.me/fng/",
+  "polymarket_enabled": false
+}

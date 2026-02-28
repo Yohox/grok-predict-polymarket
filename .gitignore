@@ -1,0 +1,6 @@
+.env
+*.log
+bin/
+*.db
+*.db-journal
+.idea
